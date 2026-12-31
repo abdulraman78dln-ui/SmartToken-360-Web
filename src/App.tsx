@@ -29,7 +29,7 @@ import {
   Store,
   Sun,
   Ticket,
-  Translate,
+  Languages,
   Volume2,
   X,
 } from 'lucide-react';
@@ -467,7 +467,7 @@ export default function App() {
           </div>
           <div className="row" style={{ justifyContent: 'center' }}>
             <button className="chip" onClick={() => setIsHindi((v) => !v)}>
-              <Translate size={16} /> {isHindi ? 'English' : 'हिन्दी'}
+              <Languages size={16} /> {isHindi ? 'English' : 'हिन्दी'}
             </button>
             <button className="chip" onClick={() => setElderly((v) => !v)}>
               <Accessibility size={16} /> {isHindi ? 'बड़ा फ़ॉन्ट' : 'Elderly Mode'}
@@ -502,7 +502,7 @@ export default function App() {
             <ShieldCheck size={15} /> {isHindi ? 'एडमिन' : 'Admin'}
           </button>
           <button className="chip" onClick={() => setIsHindi((v) => !v)}>
-            <Translate size={15} /> {isHindi ? 'EN' : 'हिन्दी'}
+            <Languages size={15} /> {isHindi ? 'EN' : 'हिन्दी'}
           </button>
           <button className="chip" onClick={() => setElderly((v) => !v)} title="Elderly Large Text">
             <Accessibility size={15} />
