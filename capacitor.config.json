@@ -1,0 +1,6 @@
+{
+  "appId": "com.smarttoken360.app",
+  "appName": "SmartToken 360",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
